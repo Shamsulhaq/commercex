@@ -1,0 +1,3 @@
+"""
+Customers module for CommerceX.
+"""

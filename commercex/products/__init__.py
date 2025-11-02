@@ -1,0 +1,3 @@
+"""
+Products module for CommerceX.
+"""
